@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="208" viewBox="0 0 490 208" role="img" aria-label="Testing &amp; delivery · Jest · Supertest · Docker · GitHub Actions">
+<title>Testing &amp; delivery · Jest · Supertest · Docker · GitHub Actions</title>
+<defs>
+<clipPath id="frame"><rect width="490" height="208" rx="21"/></clipPath>
+<linearGradient id="panel" x2="1" y2="0"><stop offset="0" stop-color="#28234a"/><stop offset="1" stop-color="#0a152b"/></linearGradient>
+<style>.phone{display:none}@media(max-width:520px){.wide{display:none}.phone{display:inline}}</style>
+</defs>
+<g clip-path="url(#frame)" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="490" height="208" fill="url(#panel)"/><g transform="translate(31 16)"><path d="M9 7v33m0 -9q0 -8 9 -8h8" stroke="#b4a1ff" stroke-width="4" fill="none"/><circle cx="9" cy="9" r="7" fill="#b4a1ff"/><circle cx="9" cy="39" r="7" fill="#b4a1ff"/><circle cx="34" cy="23" r="14" fill="#ad87ef"/><path d="M27 23l5 5 9 -10" stroke="#fff" stroke-width="3.3" fill="none"/></g><text x="96" y="55" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="36" fill="#d2b6ff" letter-spacing="-0.5">Testing &amp; delivery</text><text x="32" y="118" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="500" font-size="33" fill="#fcfdff" letter-spacing="0">Jest · Supertest</text><text x="32" y="166" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="500" font-size="33" fill="#d6e3f6" letter-spacing="0">Docker · GitHub Actions</text>
+</g>
+</svg>

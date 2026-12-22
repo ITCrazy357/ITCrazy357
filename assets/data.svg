@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="208" viewBox="0 0 490 208" role="img" aria-label="Data · PostgreSQL · MySQL · Redis · Prisma · TypeORM">
+<title>Data · PostgreSQL · MySQL · Redis · Prisma · TypeORM</title>
+<defs>
+<clipPath id="frame"><rect width="490" height="208" rx="21"/></clipPath>
+<linearGradient id="panel" x2="1" y2="0"><stop offset="0" stop-color="#2b2741"/><stop offset="1" stop-color="#0a152b"/></linearGradient>
+<style>.phone{display:none}@media(max-width:520px){.wide{display:none}.phone{display:inline}}</style>
+</defs>
+<g clip-path="url(#frame)" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="490" height="208" fill="url(#panel)"/><g transform="translate(31 16)"><g transform="translate(0 31)"><path d="M6 0V9C6 21 43 21 43 9V0Z" fill="#b96835"/><path d="M6 0C6 -10 43 -10 43 0S6 10 6 0" fill="#ffe1a7"/><path d="M13 10l5 1" stroke="#ffecae" stroke-width="2.4" fill="none"/></g><g transform="translate(0 19)"><path d="M6 0V9C6 21 43 21 43 9V0Z" fill="#db8849"/><path d="M6 0C6 -10 43 -10 43 0S6 10 6 0" fill="#ffe1a7"/><path d="M13 10l5 1" stroke="#ffecae" stroke-width="2.4" fill="none"/></g><g transform="translate(0 7)"><path d="M6 0V9C6 21 43 21 43 9V0Z" fill="#db8849"/><path d="M6 0C6 -10 43 -10 43 0S6 10 6 0" fill="#ffe1a7"/><path d="M13 10l5 1" stroke="#ffecae" stroke-width="2.4" fill="none"/></g></g><text x="96" y="55" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="36" fill="#ffc878" letter-spacing="-0.5">Data</text><text x="32" y="118" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="500" font-size="33" fill="#fcfdff" letter-spacing="0">PostgreSQL · MySQL</text><text x="32" y="166" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="500" font-size="33" fill="#d6e3f6" letter-spacing="0">Redis · Prisma · TypeORM</text>
+</g>
+</svg>

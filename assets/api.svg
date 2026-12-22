@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="208" viewBox="0 0 490 208" role="img" aria-label="Backend · TypeScript · Node.js · NestJS · REST · SSE">
+<title>Backend · TypeScript · Node.js · NestJS · REST · SSE</title>
+<defs>
+<clipPath id="frame"><rect width="490" height="208" rx="21"/></clipPath>
+<linearGradient id="panel" x2="1" y2="0"><stop offset="0" stop-color="#14324b"/><stop offset="1" stop-color="#0a152b"/></linearGradient>
+<style>.phone{display:none}@media(max-width:520px){.wide{display:none}.phone{display:inline}}</style>
+</defs>
+<g clip-path="url(#frame)" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="490" height="208" fill="url(#panel)"/><g transform="translate(31 16)"><rect x="1" y="5" width="47" height="37" fill="#09162e" rx="6"/><rect x="4" y="7" width="41" height="5" fill="#3ca5b8" rx="2"/><path d="M15 21L9 27L15 33M34 21L40 27L34 33M27 18L21 35" stroke="#7bffeb" stroke-width="3.2" fill="none"/><circle cx="9" cy="10" r="1.5" fill="#ffcb71"/><circle cx="15" cy="10" r="1.5" fill="#d6ffff"/></g><text x="96" y="55" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="36" fill="#6ce6e2" letter-spacing="-0.5">Backend</text><text x="32" y="118" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="500" font-size="33" fill="#fcfdff" letter-spacing="0">TypeScript · Node.js</text><text x="32" y="166" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="500" font-size="33" fill="#d6e3f6" letter-spacing="0">NestJS · REST · SSE</text>
+</g>
+</svg>

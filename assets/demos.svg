@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="267" height="58" viewBox="0 0 267 58" role="img" aria-label="Demo accounts">
+<title>Demo accounts</title>
+<defs>
+<clipPath id="frame"><rect width="267" height="58" rx="18"/></clipPath>
+
+<style>.phone{display:none}@media(max-width:520px){.wide{display:none}.phone{display:inline}}</style>
+</defs>
+<g clip-path="url(#frame)" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="267" height="58" fill="#11203b"/><g transform="translate(16 12)"><path d="M15 20A8 8 0 1 1 11 16L24 3H31V10H26V15H21L15 21Z" stroke="#ffcc76" stroke-width="2.3" fill="none"/><circle cx="9" cy="24" r="2.2" fill="#ffcc76"/></g><text x="60" y="37" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="23" fill="#f5faff" letter-spacing="0">Demo accounts</text><path d="M237 34l11 -11m-9 0h9v9" stroke="#a8c2e1" stroke-width="2.3" fill="none"/>
+</g>
+</svg>
